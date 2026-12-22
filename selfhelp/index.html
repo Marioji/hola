@@ -1,1 +1,18 @@
-
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Un momento…</title>
+</head>
+<body style="font-family:sans-serif;display:grid;place-items:center;min-height:90vh">
+  <p id="msg"></p>
+  <script>
+    // Lo único que hay que editar: la dirección entre comillas.
+    const DESTINO = "https://made-by.web.app";
+    if (DESTINO) location.replace(DESTINO);
+    else document.getElementById("msg").textContent = "Próximamente.";
+  </script>
+</body>
+</html>
